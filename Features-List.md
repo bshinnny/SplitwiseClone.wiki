@@ -10,27 +10,39 @@
 * Delete friends. (DELETE)
    1. On a friend's profile, when user clicks the "Settings" icon, user has the option to delete a friend.
    2. This button will take user to the Delete a Friend page where user A can confirm if they want to actually remove user B as a friend.
+
 ### Expenses:
-* Create Expenses
-   1. From the dashboard, create an orange button to “Add an expense”.
-   2. From the friend sidebar, an orange button to “Add an expense”
-   3. From the group (if time allows), the orange button to “Add an expense”
-   4. Module to add expense
-* Display Expenses
-   1. All expenses tab
-   2. On the dashboard
-   3. Show expenses after clicking on the friend profile
-* Delete Expenses
-   Conditionally render if you are the owner of expense, can delete expense
-* Update Expenses
-   The Edit button next to the delete expense button brings up the form (same as create expense)
-   CAN ONLY update or delete expenses if you’re the owner of the created expense
+* Add a new expense. (POST)
+   1. User can add an expense for any group or friend(s).
+       - This will take user to the "Add an Expense" modal, where after specifying group/friend(s), description, amount, split, & notes, the expense will be posted for all users involved. 
+   2. From the dashboard, user can add any expense for a group or friend(s) by clicking on the orange "Add an Expense" button.
+   3. From a friend's profile, user can add any expense for that friend(s) by clicking on the orange "Add an Expense" button.
+   4. From a group's profile, user can add any expense for that group by clicking on the orange "Add an Expense" button.
+* Display user expenses. (GET)
+   1. On the dashboard, user can see what they owe to other users and what they are owed from other users.
+   2. On the "All Expenses" page, user can see history of past expenses paid and paid out as well as current expenses.
+* Display expenses with a friend. (GET)
+   1. Similar to the "All Expenses" page, user can see history of past expenses paid and paid out as well as current expenses with the friend.
+* Display expenses with a group. (GET)
+   1. Similar to the "All Expenses" page, user can see history of past expenses paid and paid out as well as current expenses with the group.
+* Delete an expense. (DELETE)
+   1. If user is the owner/payer of that expense, user has the option to remove that expense if it hasn't yet been paid back.
+* Update an expense. (UPDATE)
+   1. If user is the owner/payer of that expense, user has the option to edit that expense if it hasn't yet been paid back.
+
 ### Comments: 
-* create comments
-* display comments
-* delete comments
-* update comments
-### Groups
+* Create an expense comment. (POST)
+   1. Users associated with the expense can post a comment on that expense by clicking on any displayed expense and adding text into the "Notes/Comments" box and clicking the orange "Submit" button.
+* Display expense's comments. (GET)
+   1. When clicking on any displayed expense, user can see any comments made by users involved with that expense in the "Notes and Comments" section.
+* Delete an expense comment. (DELETE)
+   1. When clicking on any displayed expense, user can see any comments made by users involved with that expense in the "Notes and Comments" section.
+      - If user owns this comment, they should be able to delete it by clicking the "X" button.
+* Update an expense comment. (UPDATE)
+   1. When clicking on any displayed expense, user can see any comments made by users involved with that expense in the "Notes and Comments" section.
+      - If user owns this comment, they should be able to update it by first clicking the "Edit" button and then filling out the "Notes/Comments" box before clicking the orange "Submit" button.
+
+### Groups:
 * Create group
    1. Form to create a group
    2. Form to create a group
