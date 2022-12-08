@@ -21,7 +21,7 @@ As an unregistered user, I want an easily distinguishable button that will allow
 When I'm on the /login page:
 - I can click on a Demo User button to log in and see the functionality of the website as if I was a registered user.
 ### Log out
-- As a logged-in user, I want to log out with an easy-to-find button on the navigation bar.
+As a logged-in user, I want to log out with an easy-to-find button on the navigation bar.
 
 While on any page of the site:
 - I can log out of my account and be redirected to the home page.
