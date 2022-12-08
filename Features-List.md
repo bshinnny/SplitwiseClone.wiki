@@ -22,10 +22,10 @@
    The Edit button next to the delete expense button brings up the form (same as create expense)
    CAN ONLY update or delete expenses if you’re the owner of the created expense
 ### Comments: 
-   1. create comments
-   2. display comments
-   3. delete comments
-   4. update comments
+* create comments
+* display comments
+* delete comments
+* update comments
 ### Groups
 * Create group
    1. Form to create a group
