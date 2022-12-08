@@ -2,7 +2,7 @@
 *  Add friend
 1. if expense or payment is made, friend automatically added
 2. Add friend through matching email (automatic)
-Display friends
+* Display friends
 Side bar to display list of friends
 Delete friends
 Settings icon -> dropdown -> button to delete friend -> another page with <h1> “Edit Friend Info” <h3> Friend Email, 2 buttons cancel & delete friend
