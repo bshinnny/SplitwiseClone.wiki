@@ -22,3 +22,4 @@ As a logged-in user, I want to log out with an easy-to-find button on the naviga
 While on any page of the site:
 I can log out of my account and be redirected to the home page.
 ***
+### Friending
