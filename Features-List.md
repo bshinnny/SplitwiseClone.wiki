@@ -43,20 +43,18 @@
       - If user owns this comment, they should be able to update it by first clicking the "Edit" button and then filling out the "Notes/Comments" box before clicking the orange "Submit" button.
 
 ### Groups:
-* Create group
-   1. Form to create a group
-   2. Form to create a group
-   3. Add users based on email
-   4. Throw an error if the email doesn’t exist
-   The form includes the name of the group, description, and group type (list: home, trip couple, other)1. Add users based on email
-   Throw an error if the email doesn’t exist
-   The form includes the name of the group, description, and group type (list: home, trip couple, other)
-* Update Group
-   A button that brings up a form to update the name of the group, description, and group type (list: home, trip, couple, other)
-* Delete Group
-   Button to delete the group and sets group_id of expenses/transactions to null
-### Transaction History: 
-* Show History
-   1. When an expense is paid/complete, show it as a transaction on the “Transaction History” tab
-   2. display history
-   3. delete the history
+* Create a group. (POST)
+   1. On the "Groups" section of the sidebar, user can create a new group by clicking the "Add Group" button.
+      - This action should redirect user to the "Create a Group" form where user can input group name, members, and group type.
+      - Group members will be added by email with the server returning an error if that email doesn't belong to a user.
+* Display a group. (GET)
+   1. After clicking on an already created group in the "Groups" section of the sidebar, user should see group information including expenses and group members.
+* Update a group. (UPDATE)
+   1. When on a group's page, a member of that group can click the "Settings" icon and have the option to edit group information including group name, members, and group type.
+* Delete a group. (DELETE)
+   1. When on a group's page, a member of that group can click the "Settings" icon and have the option to delete group information including group name, members, and group type.
+      - Deleting a group will also delete that groups expense/transaction history.
+
+### Transaction History (BONUS): 
+* Display Transaction History (GET)
+   1. When an expense is fully paid or fully received, show it as a transaction on the “Transaction History” tab in the sidebar.
