@@ -1,11 +1,15 @@
 ### Friending:
-*  Add friend
-   1. if an expense or payment is made, a friend automatically added
-   2. Add friend through matching email (automatic)
-* Display friends
-   Sidebar to display a list of friends
-* Delete friends
-   Settings icon -> dropdown -> button to delete friend -> another page with “Edit Friend Info” Friend Email, 2 buttons cancel & delete friend
+*  Adding a friend. (POST)
+   1. If an expense or payment is made, a friend is automatically added.
+   2. Add friend through matching email through "Add Friend" button on the sidebar. (AUTOMATIC)
+* Display all friends. (GET)
+   1. On any display screen, friends should be visible from the sidebar.
+* Display specific friend's profile. (GET)
+   1. When clicking on a friend's name in the sidebar, take user to friend's profile.
+   2. Display friend information and transaction history between user and that friend.
+* Delete friends. (DELETE)
+   1. On a friend's profile, when user clicks the "Settings" icon, user has the option to delete a friend.
+   2. This button will take user to the Delete a Friend page where user A can confirm if they want to actually remove user B as a friend.
 ### Expenses:
 * Create Expenses
    1. From the dashboard, create an orange button to “Add an expense”.
