@@ -7,12 +7,12 @@ I would like to be signed in after registration to begin accessing the dashboard
 When I enter invalid data on the sign-up form:
 I would like to see the errors that I need to fix from validations.
 ### Log in
-* As a registered user, I want to be able to log into my account via a login form.
-  When I'm on the /login page:
-* I would like to enter my email and password on a well-laid-out form.
-* I would like to be signed in and redirected to my dashboard page to access all my expenses and more.
-  When I enter invalid data on the sign-up form:
-* I would like to see the errors that I need to fix from validations.
+As a registered user, I want to be able to log into my account via a login form.
+When I'm on the /login page:
+I would like to enter my email and password on a well-laid-out form.
+I would like to be signed in and redirected to my dashboard page to access all my expenses and more.
+When I enter invalid data on the sign-up form:
+I would like to see the errors that I need to fix from validations.
 ### Demo User
 As an unregistered user, I want an easily distinguishable button that will allow me to see the functionality of the site without signing up.
 When I'm on the /login page:
@@ -22,5 +22,11 @@ As a logged-in user, I want to log out with an easy-to-find button on the naviga
 While on any page of the site:
 I can log out of my account and be redirected to the home page.
 ***
-### Friending:
-
+## Friending:
+### Adding friends
+As a registered user, I want to be able to add a friend by clicking an add button and adding a friend by searching for their name or email address
+so that I can split an expense with a selected friend.
+### Display friends
+As a registered user, I would like to have a sidebar to display all my friends with their full names, so that would help me to know who my friends are and how many friends I have.
+### Delete a friend
+As a registered user, I'd like to have the power to delete my friends, at the same time, when a friend is deleted, I'd like to have a pop-up window for confirmation, when the deletion is confirmed, his/her name should be removed from my friend list, and all the expenses I've shared with him or she should be deleted unless the expense is group expense, then the friend will be removed from my friends' list but the expense will still be visible for me.
