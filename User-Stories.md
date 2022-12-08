@@ -29,11 +29,11 @@ While on any page of the site:
 ## Friending:
 ### Adding friends.
 As a registered user, I want to be able to add a friend by clicking an add button and adding a friend by searching for their name or email address
-so that I can split an expense with a selected friend.
+so that I can split an expense with the selected friend.
 ### Display friends.
-As a registered user, I would like to have a sidebar to display all my friends with their full names, so that would help me to know who my friends are and how many friends I have.
+As a registered user, I would like to have a sidebar to display all my friends with their full names, so I could determine my friends and how many friends I have.
 ### Delete a friend.
-As a registered user, I'd like to have the power to delete my friends, at the same time, when a friend is deleted, I'd like to have a pop-up window for confirmation, when the deletion is confirmed, his/her name should be removed from my friend list, and all the expenses I've shared with him or she should be deleted unless the expense is group expense, then the friend will be removed from my friends' list but the expense will still be visible for me.
+As a registered user, I'd like to have the power to remove my friends, and at the same time, when a friend is removed, I'd like to have a pop-up window for confirmation. When the deletion is confirmed, his/her name should be removed from my friend list. In group expenses, the friend will be removed from my list of friends, but the expense will still be visible.
 ***
 ## Comments:
 ### Adding comments.
