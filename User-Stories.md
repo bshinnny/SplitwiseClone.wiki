@@ -40,3 +40,13 @@ As a registered user, I want to be able to view a list of all posted comments on
 As a registered user, I want to be able to update my comment after posting. After clicking an "edit" button, I want my edited comment to be updated and displayed for other users to see.
 ### Delete comments
 As a registered user, I want to be able to delete my comment on an expense. After clicking a "delete" button, I want my deleted comment to no longer exist for other users to see.
+
+## Expenses
+### Add an expense
+As a registered user, I want to be able to add an expense that should be split with a friend or amongst a group. This should be accessible from the dashboard, a group's profile, as well as a friend's profile. I would like for the charge per user to have the option of dollar amount, percentage, or an equal split.
+### View your expenses
+As a registered user, I should be able to view my expenses/charges in my dashboard, a group's profile, or my friend's profile.
+### Edit an expense
+As a registered user, I want to be able to edit/update my outgoing expenses. After clicking the "edit" button on any particular expense I should be able to edit the amount, description, title, or split of that expense for any group or friend.
+### Delete an expense
+As a registered user, I want to be able to delete my outgoing expenses. After clicking on an expense's "delete" button, I should have that expense removed from any dashboard, group, or friend it was a part of. That expense should also be removed from the split calculation.
