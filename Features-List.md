@@ -5,7 +5,7 @@
 * Display friends
 Sidebar to display a list of friends
 * Delete friends
-Settings icon -> dropdown -> button to delete friend -> another page with <h1> “Edit Friend Info” <h3> Friend Email, 2 buttons cancel & delete friend
+Settings icon -> dropdown -> button to delete friend -> another page with “Edit Friend Info” Friend Email, 2 buttons cancel & delete friend
 ### Expenses:
 * Create Expenses
 1. From the dashboard, create an orange button to “Add an expense”.
