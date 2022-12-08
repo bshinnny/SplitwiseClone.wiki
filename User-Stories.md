@@ -30,3 +30,13 @@ so that I can split an expense with a selected friend.
 As a registered user, I would like to have a sidebar to display all my friends with their full names, so that would help me to know who my friends are and how many friends I have.
 ### Delete a friend
 As a registered user, I'd like to have the power to delete my friends, at the same time, when a friend is deleted, I'd like to have a pop-up window for confirmation, when the deletion is confirmed, his/her name should be removed from my friend list, and all the expenses I've shared with him or she should be deleted unless the expense is group expense, then the friend will be removed from my friends' list but the expense will still be visible for me.
+***
+## Comments:
+### Adding comments
+As a registered user, I want to be able to add comments to my existing expenses and transaction history. When I click an "add comment" button, I want to post my comment for other users to see.
+### Get comments
+As a registered user, I want to be able to view a list of all posted comments on a given expense. I want to read all user comments for that given transaction.
+### Update comments
+As a registered user, I want to be able to update my comment after posting. After clicking an "edit" button, I want my edited comment to be updated and displayed for other users to see.
+### Delete comments
+As a registered user, I want to be able to delete my comment on an expense. After clicking a "delete" button, I want my deleted comment to no longer exist for other users to see.
