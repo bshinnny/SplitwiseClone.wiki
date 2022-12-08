@@ -39,7 +39,8 @@ The form includes the name of the group, description, and group type (list: home
 A button that brings up a form to update the name of the group, description, and group type (list: home, trip, couple, other)
 * Delete Group
 Button to delete the group and sets group_id of expenses/transactions to null
-* Transaction History: 
-Show History
-When an expense is paid/complete, show as a transaction on the “Transaction History” tab
-display history, delete the history
+### Transaction History: 
+* Show History
+1. When an expense is paid/complete, show it as a transaction on the “Transaction History” tab
+2. display history
+3. delete the history
